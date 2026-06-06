@@ -174,6 +174,7 @@ Before issuing your first invoice, you must ensure your product catalog is confi
 2. Go to **Settings** (Gear Icon) in the top-right corner, and select **Marketplace** > **All**.
 3. Search for **"Wanas Apps ETA Integration"** (or use the direct onboarding installation link sent to your email).
 4. Click **Install**, agree to the terms, and complete the installation wizard.
+5. **Onboarding Setup**: After installing the extension, visit the onboarding portal at [eta.wanasapps.com](https://eta.wanasapps.com) to complete your basic company information setup.
 
 ---
 
