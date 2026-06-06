@@ -174,29 +174,30 @@ Before issuing your first invoice, you must ensure your product catalog is confi
 2. Go to **Settings** (Gear Icon) in the top-right corner, and select **Marketplace** > **All**.
 3. Search for **"Wanas Apps ETA Integration"** (or use the direct onboarding installation link sent to your email).
 4. Click **Install**, agree to the terms, and complete the installation wizard.
-5. **Onboarding Setup**: After installing the extension, visit the onboarding portal at [eta.wanasapps.com](https://eta.wanasapps.com) to complete your basic company information setup. During these onboarding steps, you will select your preferred subscription plan. *Note: All plans start with a 15-day free trial.*
 
 ---
 
-## 🖥️ Step 2: Install the Desktop Companion Client
+## 🌐 Step 2: Complete Onboarding Setup (eta.wanasapps.com)
+*All system configurations, settings, tax mapping, and credentials are set up dynamically during onboarding. You do not need to configure anything manually inside Zoho Books.*
+
+1. Go to the onboarding portal at [eta.wanasapps.com](https://eta.wanasapps.com) and log in.
+2. Complete the onboarding wizard steps:
+   - **Connect Zoho**: Authorize the Wanas Apps integration to link with your Zoho Books profile.
+   - **Select Organization**: Pick your target business organization.
+   - **Select Subscription**: Choose your plan. *Note: All plans start with a 15-day free trial.*
+   - **Connection Key**: Generate your secure local connection key (this key is synced automatically to Zoho Books).
+   - **Tax Mapping**: Map your Zoho Books tax rates (VAT/TDS) to official codes.
+   - **Issuer & ETA Credentials**: Input your corporate taxpayer ID, branch address details, and your ETA Client ID / Client Secret credentials.
+
+---
+
+## 🖥️ Step 3: Install the Desktop Companion Client
 *The desktop companion application is required to safely connect your physical USB signature token to your Zoho Books cloud platform.*
 
 1. Log into your **Wanas Apps Client Portal** and download the latest Windows installer (`.msi`).
 2. Run the installer and follow the prompt instructions.
 3. Once installation completes, you will see the **Wanas Apps Companion** icon in your Windows System Tray (bottom-right corner, near the clock).
 4. **Plug in your physical USB Token** to your computer.
-
----
-
-## ⚙️ Step 3: Configure Settings in Zoho Books
-1. In Zoho Books, navigate to **Settings** > **Extensions** > **Installed Extensions**.
-2. Find the **Wanas Apps ETA Integration** and click **Configure**.
-3. Under the **ETA Credentials** tab, input the following details:
-   - **Taxpayer Registration Number**: Your company's 9-digit tax number.
-   - **ETA Client ID** & **Client Secret**: Obtained from your official ETA taxpayer portal profile.
-   - **Default Activity Code**: Your primary tax activity code.
-   - **Branch ID**: Your branch registration ID (e.g., `0` for the main branch).
-4. Click **Save Settings**.
 
 ---
 
