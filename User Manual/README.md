@@ -1,16 +1,45 @@
-# 📖 Wanas Apps — User Setup & Usage Guide
-
-Welcome to the **Wanas Apps ETA Integration Suite**! This step-by-step guide will help you install, configure, and use the integration to sign and submit invoices directly from **Zoho Books** to the **Egyptian Tax Authority (ETA) Portal**.
+<div align="center">
+  <img src="../assets/WA-Logo_PP_Whilte.svg" alt="Wanas Apps Logo" width="320" style="background: #111; padding: 25px 35px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);" />
+  
+  # Wanas Apps — User Setup & Usage Guide
+  
+  <p align="center">
+    A comprehensive, step-by-step setup and operations guide to configure and use the <b>Wanas Apps integration</b> to sign and submit invoices directly from <b>Zoho Books</b> to the <b>Egyptian Tax Authority (ETA) Portal</b>.
+  </p>
+</div>
 
 ---
 
 ## 📋 Prerequisites
 
-Before you start, make sure you have:
-1. **Zoho Books Admin Access**: Admin rights are required to install and configure extensions.
-2. **Physical USB Signature Token or Smart Card**: An active USB hardware security module (e.g., ePass2003) or electronic seal.
-3. **USB Token Driver Installed**: Ensure the middleware software provided by your token issuer (such as *SafeNet Authentication Client* or *ePass2003 Token Manager*) is installed and running, and detects your token.
-4. **Windows PC**: The local desktop companion application requires **Windows 10 or Windows 11 (64-bit)**.
+Before beginning, please ensure you satisfy the following customer system prerequisites:
+
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="30%">Prerequisite</th>
+      <th width="70%">Requirement Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Zoho Books Admin Access</b></td>
+      <td>Administrator privileges are required to install and authorize marketplace integrations in your Zoho organization.</td>
+    </tr>
+    <tr>
+      <td><b>Physical USB E-Seal Token</b></td>
+      <td>An active USB hardware security module (e.g., ePass2003) containing your corporate electronic seal (E-Seal).</td>
+    </tr>
+    <tr>
+      <td><b>USB Driver / Middleware</b></td>
+      <td>Corresponding manufacturer software (such as <i>SafeNet Authentication Client</i> or <i>ePass2003 Token Manager</i>) must be installed and active on the machine.</td>
+    </tr>
+    <tr>
+      <td><b>Operating System</b></td>
+      <td>Windows PC running <b>Windows 10 or Windows 11 (64-bit)</b> is required for the local API bridge.</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
